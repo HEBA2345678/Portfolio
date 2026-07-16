@@ -12,7 +12,11 @@ const projects = [
     description:
       "A training and internship platform connecting students with companies — designed end to end, from competitive research to a full high-fidelity student app.",
     tech: ["Figma", "User Research", "Wireframing", "Prototyping", "Design System"],
-    image: { label: "Sha8lny — UI/UX Case Study", src: "/projects/sha8lny/hero-sha8lny.webp" },
+    image: {
+  label: "Sha8lny — UI/UX Case Study",
+  src: "/projects/sha8lny/competitive-analysis.webp",
+}
+,
     links: {
       behance:
         "https://www.behance.net/gallery/244510451/Sha8lny-Learning-Training-App-UIUX-Case-Study",
