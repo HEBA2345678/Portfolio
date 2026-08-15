@@ -6,7 +6,7 @@ const certifications = [
   },
   {
     id: 2,
-    name: "ITI – Freelancing Track",
+    name: "Itida Gigs – Freelancing Track Program",
     issuer: "Freelancing Fundamentals & Digital Freelancing",
   },
   {
